@@ -12,7 +12,6 @@ endif()
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 project(progressBarThingy VERSION 1.7.4)
 
-# Set up the mod binary
 add_library(${PROJECT_NAME} SHARED
         src/dllmain.cpp
         src/settings/dialog.cpp
@@ -27,7 +26,6 @@ endif()
 
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
-# Set up dependencies, resources, and link Geode.
 setup_geode_mod(${PROJECT_NAME})
 
 target_compile_definitions(${PROJECT_NAME} PRIVATE NOMINMAX)
